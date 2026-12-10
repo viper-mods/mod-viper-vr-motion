@@ -1,7 +1,7 @@
 [package]
 name = "viper_vr_motion"
 description = "VIper VR Motion Controls: Quest / Touch motion controllers for VIper VR (controller mapping and experimental hand-aimed guns)."
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 license = "GPL-3.0-or-later"
 publish = false
@@ -14,8 +14,8 @@ name = "viper_vr_motion"
 crate-type = ["cdylib"]
 
 [dependencies]
-viper = { git = "https://github.com/viper-community/viper", rev = "171633154db96d3a049423c94a30e85a9218fdc8" }
-viper-rt = { git = "https://github.com/viper-community/viper", rev = "171633154db96d3a049423c94a30e85a9218fdc8" }
+viper = { git = "https://github.com/viper-community/viper", rev = "aa18256e3c71914611f2b8a10b905bcfebcb8126" }
+viper-rt = { git = "https://github.com/viper-community/viper", rev = "aa18256e3c71914611f2b8a10b905bcfebcb8126" }
 libm = "0.2"
 
 [profile.dev]
