@@ -1,0 +1,7 @@
+# What the VIper marketplace needs to know about this mod. The version is the one in Cargo.toml.
+id = "viper-vr-motion"
+dll = "viper_vr_motion.dll"
+name = "VIper VR Motion Controls (experimental)"
+description = "Experimental add-on for VIper VR: play with Quest / Touch motion controllers. Sticks, triggers, grips and buttons drive the game as an Xbox controller would, with a remappable layout and a left-handed option. Experimental hand-aimed guns: point your hand to aim, pull the trigger to fire. Needs VIper VR 0.3.12 or later; VIper VR itself stays controller-only."
+license = "GPL-3.0-or-later"
+abi = 2

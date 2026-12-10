@@ -1,0 +1,30 @@
+[package]
+name = "viper_vr_motion"
+description = "VIper VR Motion Controls: Quest / Touch motion controllers for VIper VR (controller mapping and experimental hand-aimed guns)."
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+publish = false
+
+# A mod is its own workspace: it is always built for x86_64-pc-windows-msvc (see .cargo/config.toml).
+[workspace]
+
+[lib]
+name = "viper_vr_motion"
+crate-type = ["cdylib"]
+
+[dependencies]
+viper = { git = "https://github.com/viper-community/viper", rev = "171633154db96d3a049423c94a30e85a9218fdc8" }
+viper-rt = { git = "https://github.com/viper-community/viper", rev = "171633154db96d3a049423c94a30e85a9218fdc8" }
+libm = "0.2"
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
+opt-level = "s"
+lto = true
+codegen-units = 1
+debug = false
+strip = true
