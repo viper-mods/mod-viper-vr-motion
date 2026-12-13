@@ -78,3 +78,7 @@ Don't edit `.github/` or `CODEOWNERS`: they come from the VIper template.
 ## License
 
 GPL-3.0-or-later. See `LICENSE`.
+
+## Credits
+
+- **bobinson** (`@sirbobinson`, [Discord](https://discord.com/users/733819417489702973)) — VR request & headset testing
